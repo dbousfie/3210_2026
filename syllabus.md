@@ -2201,6 +2201,15 @@ Term assignments due dates are variable based on which assignment is chosen - pa
 
 Community engaged learning information is available in brightspace
 
+Question: If you handed back my essay and it did not meet the qualifications for submissions, would you like me to hand in a new one or still do the revise and submit? 
+
+Answer: That's really up to you. If you revise and resubmit your grade can only go up, in most cases the revise and resubmit is a new assignment, where you just need to address the major concerns I left on the paper. If you think of it as a 30% grade bump, you would only need to do 30% more work on the revise and resubmit. You don't have to address every suggested change, but you have to prioritize a few and make those changes. The word count does not apply on a revise and resubmit, because you are addressing concerns from the original submission.
+
+If you want to do a entirely new submission I have to mark that from scratch in which case, we are starting from scratch.
+
+I leave that decision with you,
+
+
 Question: can I do the same media as someone else for the media assessment even if they've signed up for the same movie
 Answer: yes there's no restrictions on the number of students that can do the same media
 
